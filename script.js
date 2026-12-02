@@ -7,6 +7,6 @@ boton.addEventListener("click", () => {
   puntos += 2;
   contador.textContent = puntos;
   if(puntos>=20){
-   //nidea de la linea que tengo que poner aqui
+    mensaje.textContent = "¡Objetivo alcanzado!";
   }
 });
