@@ -8,3 +8,8 @@ Abre index.html en el navegador.
 1. Abre index.html en tu navegador.
 2. Pulsa el botón para conseguir puntos.
 3. Intenta llegar a 20 puntos.
+
+## Equipo de desarrollo
+- A: Paloma A.
+- B: Rafa B.
+- C: Jonatan C.
